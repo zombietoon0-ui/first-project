@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đánh Giá</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            background-color: black;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+
+        .khung{
+            background-color: #0b2b3a; 
+            color:white;
+            padding: 12px;
+        }
+
+        .chuphatsang{
+            font-size: large;
+        }
+
+        .banner{
+            font-size: large;
+            text-align: center;
+            background: linear-gradient(90deg,#04a8ff,#5bd0ff);
+            color: black;
+            padding: 30px 12px;
+            font-weight: 700;
+        }
+
+        /* FORM ĐÁNH GIÁ */
+        .form-khung{
+            background-color: #ffffff;
+            color: rgb(0, 0, 0);
+            width: 90%;
+            max-width: 500px;
+            margin: 30px auto;
+            padding: 20px;
+            border-radius: 10px;
+            
+        }
+
+        label{
+            font-weight: 600;
+        }
+
+        .input-text, textarea{
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            margin-bottom: 18px;
+            border-radius: 6px;
+            border: none;
+            outline: none;
+        }
+
+        .btn{
+            width: 100%;
+            padding: 12px;
+            background-color: #04a8ff;
+            border: none;
+            color: black;
+            font-size: 16px;
+            font-weight: 700;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .btn:hover{
+            background-color: #5bd0ff;
+        }
+        .btn:active{
+            background-color: #04a8ff;
+        }
+        .form-khungliteblack{
+            border-color: black;
+            background-color: black;
+            border-radius: 5px;
+        }
+        .form-khunglitewhite{
+            border-color: white;
+            background-color: white;
+            border-radius: 5px;
+        }
+        .textarea{
+            display: none
+        }
+
+    </style>
+</head>
+<body>
+    <!--FORM HEADER-->
+    <header class="khung">
+        <strong class="chuphatsang">TinTrungwheystore</strong>
+    </header>
+
+    <div class="banner" aria-label="banner">
+        <strong class="chuphatsang">Cảm Xúc Của Bạn Như Thế Nào</strong>
+    </div>
+
+    <!-- FORM GÓP Ý -->
+    <div class="form-khung">
+        <h2 style="text-align:center; margin-bottom: 20px;">Góp Ý & Đánh Giá Dịch Vụ</h2>
+
+        <label>Họ và tên:</label>
+        <input class="input-text" type="text" placeholder="Nhập tên của bạn...">
+
+        <label>Mức độ hài lòng:</label><br><br>
+
+        <div class="form-khungliteblack">
+           <div class="form-khunglitewhite">
+               <input type="radio" name="rate"> Rất hài lòng <br>
+               <input type="radio" name="rate"> Hài lòng <br>
+               <input type="radio" name="rate"> Bình thường <br>
+               <input type="radio" name="rate"> Không hài lòng <br><br>
+            </div>
+        </div>
+
+        <label>Góp ý của bạn:</label>
+        <textarea class="textarea" rows="5" placeholder="Hãy cho chúng tôi biết suy nghĩ của bạn..."></textarea>
+
+        <button class="btn">Gửi Đánh Giá</button>
+    </div>
+
+</body>
+</html>

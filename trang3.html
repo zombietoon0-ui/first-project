@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mini WheyStore - Giới thiệu</title>
+  <style>
+    /* reset nhỏ */
+    * { margin:0; padding:0; box-sizing:border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #000000;
+      color: #ffffff;
+      line-height: 1.4;
+    }
+
+    /* header */
+    .header {
+      background:#0b2b3a; color:#fff;
+      padding:12px 16px;
+      display:flex; align-items:center; gap:12px;
+    }
+    .logo { font-weight:700; font-size:18px; }
+    .nav { margin-left:auto; display:flex; gap:8px; }
+    .nav a {
+      color:#fff; text-decoration:none; padding:6px 10px; border-radius:6px;
+      background: rgba(255,255,255,0.05); font-size:14px;
+    }
+
+    /* banner */
+    .banner {
+      background: linear-gradient(90deg,#04a8ff,#5bd0ff);
+      padding:20px; text-align:center; color:#002a33; font-weight:700;
+      font-size: larger;
+      font-weight: bolder;
+      text-shadow: 0px 0px 5px #e6f0ff, 0px 0px 9px #e6f0ff, 0px 0px 18px #e6f0ff;
+    }
+
+    /* container chính */
+    .container { max-width:1000px; margin:18px auto; padding:0 12px; }
+
+    /* các card info */
+    .card {
+      background:#fff; border:1px solid #eee; padding:14px; border-radius:8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.04); margin-bottom:14px;
+    }
+    .card h2 { font-size:18px; margin-bottom:8px; color:#0b2b3a; }
+    .card p { font-size:14px; color:#333; }
+
+    /* phần uy tín: dùng list đơn giản */
+    .trust-list { display:flex; gap:12px; flex-wrap:wrap; }
+    .trust-item {
+      flex: 1 1 220px;
+      background:#fff4f2; border:1px solid #ffd6d0; padding:10px; border-radius:6px;
+    }
+    .trust-item strong { display:block; margin-bottom:6px; color:#c30; }
+
+    /* nguồn nhập hàng */
+    .sources { display:flex; gap:12px; flex-wrap:wrap; }
+    .source {
+      flex:1 1 300px; background:#f8fbff; border:1px solid #e6f0ff; padding:10px; border-radius:6px;
+    }
+    .source small { display:block; color:#666; margin-top:6px; }
+
+    /* footer */
+    footer { text-align:center; color:#666; padding:18px 0; font-size:13px; }
+
+    /* responsive */
+    @media (max-width:640px) {
+      .header { flex-direction:row; align-items:center; }
+      .nav { display:none; } /* giấu nav nhỏ cho gọn */
+      .trust-list, .sources { flex-direction:column; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- header -->
+  <header class="header">
+    <div class="logo">TinTrung WheyStore</div>
+    <nav class="nav" aria-label="Chính">
+      <a href="index.html">Trang chủ</a>
+      <a href="reviews.html">Đánh giá</a>
+      <a href="about.html">Giới thiệu</a>
+    </nav>
+  </header>
+
+  <!-- banner -->
+  <section class="banner">Về chúng tôi — Uy tín & Nguồn hàng minh bạch</section>
+
+  <div class="container">
+
+    <!-- Giới thiệu shop -->
+    <section class="card" aria-labelledby="about-title">
+      <h2 id="about-title">Giới thiệu Mini WheyStore</h2>
+      <p><strong>Mini WheyStore</strong> là cửa hàng chuyên phân phối thực phẩm bổ sung (whey protein, mass, vitamin) dành cho người tập thể hình.
+         Thành lập năm 2018, chúng tôi hướng tới mục tiêu cung cấp sản phẩm chính hãng, giá hợp lý và dịch vụ giao hàng nhanh.</p>
+      <p>Sứ mệnh của chúng tôi là giúp khách hàng chọn đúng sản phẩm phù hợp với mục tiêu (tăng cơ, giảm mỡ, bổ sung dinh dưỡng) bằng cách tư vấn chính xác và minh bạch nguồn gốc hàng.</p>
+    </section>
+
+    <!-- Độ uy tín -->
+    <section class="card" aria-labelledby="trust-title">
+      <h2 id="trust-title">Độ uy tín của cửa hàng</h2>
+      <div class="trust-list">
+        <div class="trust-item">
+          <strong>Chứng nhận</strong>
+          <div>Hợp tác với nhà phân phối chính hãng tại VN; hoá đơn và COA (Certificate of Analysis) có thể cung cấp theo yêu cầu.</div>
+        </div>
+
+        <div class="trust-item">
+          <strong>Đánh giá khách hàng</strong>
+          <div>Trên các nền tảng: trung bình 4.6/5 từ hơn 1.200 đánh giá (gồm chất lượng sản phẩm & dịch vụ giao hàng).</div>
+        </div>
+
+        <div class="trust-item">
+          <strong>Bảo hành & đổi trả</strong>
+          <div>Chính sách đổi trả trong 7 ngày nếu phát hiện hàng giả hoặc lỗi do nhà sản xuất (cần hoá đơn & hình ảnh).</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nguồn nhập hàng -->
+    <section class="card" aria-labelledby="source-title">
+      <h2 id="source-title">Nguồn nhập hàng</h2>
+
+      <div class="sources">
+        <div class="source">
+          <div><strong>Nhập khẩu chính hãng từ Mỹ</strong></div>
+          <small>Thương hiệu: Optimum Nutrition, Dymatize, Rule 1 — nhập qua nhà phân phối ủy quyền tại VN.</small>
+        </div>
+
+        <div class="source">
+          <div><strong>Sản phẩm Châu Âu</strong></div>
+          <small>Hãng: Mutant, Applied Nutrition — kiểm tra COA trước khi nhập.</small>
+        </div>
+
+        <div class="source">
+          <div><strong>Sản phẩm nội địa & bổ sung</strong></div>
+          <small>Các vitamin, viên bổ sung được nhập từ nhà sản xuất trong nước hoặc khu vực ASEAN; có giấy tờ kiểm nghiệm.</small>
+        </div>
+      </div>
+
+      <p style="margin-top:10px;font-size:13px;color:#555;">
+        Lưu ý: Thông tin nguồn hàng hiển thị ở đây là mẫu minh họa. Để xem chứng nhận thực tế cho từng lô hàng, vui lòng liên hệ bộ phận chăm sóc khách hàng.
+      </p>
+    </section>
+
+    <!-- Liên hệ / thông tin bổ sung -->
+    <section class="card" aria-labelledby="contact-title">
+      <h2 id="contact-title">Liên hệ & minh bạch</h2>
+      <p>Hotline: <strong>0123-456-789</strong></p>
+      <p>Email: <strong>support@tintrungwheystore.vn</strong></p>
+      <p>Nếu bạn cần xem hoá đơn, COA, hoặc tra cứu xuất xứ sản phẩm, gửi yêu cầu kèm mã đơn hàng vào email trên — chúng tôi sẽ phản hồi trong 24 giờ.</p>
+    </section>
+
+  </div>
+
+  <footer>
+    © 2025 TinTrung WheyStore — Mô phỏng trang giới thiệu cho lab học.
+  </footer>
+
+</body>
+</html>

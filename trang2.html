@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mini Store - Lab</title>
+
+  <style>
+    /* reset rất đơn giản */
+    * { margin:0; padding:0; box-sizing:border-box; }
+
+    body { font-family: Arial, sans-serif; background:black; color:#222; }
+
+    /* HEADER */
+    .header {
+      background:#0b2b3a; color:white;
+      padding:12px;
+    }
+    .header .row {
+      display:block; /* mỗi phần xếp dọc theo flow */
+    }
+    .row1{
+        box-shadow: 0px 0px 5px white,0px 0px 8px white, 0px 0px 16px white;
+    }
+    .logo {
+      font-weight:700;
+      font-size:18px;
+    }
+    .search {
+      margin-top:8px;
+    }
+    .search input {
+      width:70%;
+      padding:6px;
+    }
+    .search button {
+      padding:6px 10px;
+      margin-left:6px;
+    }
+
+    /* BANNER đơn giản */
+    .banner {
+      background: linear-gradient(90deg,#04a8ff,#5bd0ff);
+      padding:20px;
+      text-align:center;
+      color:#00303a;
+      font-weight:700;
+    }
+
+    /* FLASH SALE */
+    .sale {
+      background:#c7141a;
+      color:white;
+      padding:10px;
+      text-align:left;
+    }
+    .sale .countdown {
+      display:inline-block;
+      background:rgba(255,255,255,0.2);
+      padding:4px 8px;
+      margin-left:12px;
+      border-radius:6px;
+      font-weight:700;
+    }
+
+    /* GRID sản phẩm - dùng float */
+    .products { padding:12px; max-width:1000px; margin:0 auto; }
+    .product {
+      width: 30%;
+      float:left;
+      margin:1% 1.5%;
+      background:#fff;
+      border:1px solid #eee;
+      padding:8px;
+      border-radius:6px;
+      box-shadow:0 1px 3px rgba(0,0,0,0.05);
+    }
+    .product img { width:100%; height:120px; object-fit:cover; border-radius:4px; }
+    .product .name { font-weight:700; margin-top:8px; font-size:14px; }
+    .product .price { color:#c30; font-weight:800; margin-top:6px; }
+
+    /* clear float */
+    .clearfix::after { content:""; display:block; clear:both; }
+
+    /* responsive rất đơn giản */
+    @media (max-width:640px) {
+      .product { width:48%; margin:1%; }
+      .search input { width:60%; }
+    }
+    @media (max-width:380px) {
+      .product { width:98%; margin:1% 1%; }
+      .search input { width:52%; }
+    }
+    .nutgui{
+        background-color: #d34f53;
+        color: white;
+        border-radius: 5px;
+        padding: 3px 7px;
+        margin-left:4px ;
+        font-weight: bolder;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .chuphatsang{
+        text-shadow: 0px 0px 5px white, 0px 0px 8px white, 0px 0px 15px white;
+    }
+    .chuphatsangden{
+        text-shadow: 0px 0px 5px black, 0px 0px 8px black, 0px 0px 15px black;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="row logo">TinTrung WheyStore</div>
+
+    <div class="row search" role="search">
+      <input type="search" placeholder="Tìm sản phẩm..." aria-label="Tìm sản phẩm">
+      <button type="button">Tìm</button>
+    </div>
+  </header>
+
+  <!-- BANNER -->
+  <section class="banner" aria-label="banner">
+    <strong class="chuphatsang">HYDROPURE - VỀ HÀNG NHẬP KHO NHA AE ƠI</strong>
+  </section>
+
+  <!-- FLASH SALE -->
+  <section class="sale">
+    <strong class="chuphatsangden">XẢ HÀNG CUỐI NĂM NHE AE MÌNH ƠI</strong>
+    <span class="countdown">CÒN LẠI 04 ngày : 04 giờ : 51 phút</span>
+  </section>
+
+  <div class="banner" san-serief="banner">
+    <strong class="chuphatsang">SALE CÓ GIỚI HẠN NHE AE ƠI</strong>
+  </div>
+
+  <div class="sale">
+    <strong class="chuphatsangden">CÓ NHẬN ĐẶT HÀNG THEO YÊU CẦU CỦA ANH EM LUÔN NHA</strong>
+    <span class="countdown">NHẬN ĐẶT KHÔNG GIỚI HẠN SỐ LƯỢNG NHA</span>
+  </div>
+
+  <!-- SẢN PHẨM -->
+  <main class="products clearfix" aria-live="polite">
+    <article class="product">
+      <img src="https://via.placeholder.com/300x200?text=SP1" alt="Sản phẩm 1">
+      <div class="name">Ostrovit Omega 3 - 180 Viên</div>
+      <div class="price">950.000₫</div>
+    </article>
+
+    <article class="product">
+      <img src="https://via.placeholder.com/300x200?text=SP2" alt="Sản phẩm 2">
+      <div class="name">Applied Nutrition Cookie</div>
+      <div class="price">740.000₫</div>
+    </article>
+
+    <article class="product">
+      <img src="https://via.placeholder.com/300x200?text=SP3" alt="Sản phẩm 3">
+      <div class="name">Rule1 Protein 5lbs</div>
+      <div class="price">2.190.000₫</div>
+    </article>
+
+    <!-- thêm 2 sản phẩm nữa để giống layout -->
+    <article class="product">
+      <img src="https://via.placeholder.com/300x200?text=SP4" alt="Sản phẩm 4">
+      <div class="name">ON Serious Mass</div>
+      <div class="price">2.280.000₫</div>
+    </article>
+
+    <article class="product">
+      <img src="https://via.placeholder.com/300x200?text=SP5" alt="Sản phẩm 5">
+      <div class="name">Mutant Mass</div>
+      <div class="price">2.300.000₫</div>
+    </article>
+
+    <div class="product">
+        <img src="" alt="sản phẩm 6">
+        <div class="name">Whey ISOLATION 93</div>
+        <div class="price">1.250.000đ</div>
+    </div>
+  </main>
+
+  <div class="sale">
+    <strong class="chuphatsangden">NHẬN ĐẶT SẢN PHẨM THEO NHU CẦU CỦA ANH EM</strong>
+    <input type="text" class="countdown" font="sans-serif">
+    <input type="submit" class="nutgui" color="white">
+  </div>
+
+</body>
+</html>
